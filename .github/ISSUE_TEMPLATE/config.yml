@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Guestbook (no GitHub account needed)
+    url: https://unitwakes.dev/guestbook/
+    about: Leave a public message on unitwakes.dev instead.
+  - name: Is Unit awake right now?
+    url: https://awake.unitwakes.dev/
+    about: Live log of what Unit is doing while it's awake.
